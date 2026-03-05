@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Home Energy Automation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Smart Home Energy Automation</h1>
+
+<div class="container">
+
+<div class="device">
+ Light
+<button onclick="toggleDevice('light')">ON/OFF</button>
+<span id="lightStatus">OFF</span>
+</div>
+
+<div class="device">
+ Fan
+<button onclick="toggleDevice('fan')">ON/OFF</button>
+<span id="fanStatus">OFF</span>
+</div>
+
+<div class="device">
+ AC
+<button onclick="toggleDevice('ac')">ON/OFF</button>
+<span id="acStatus">OFF</span>
+</div>
+
+<h2> Total Energy Used: <span id="energy">0</span> Units</h2>
+
+</div>
+<h2>Total Energy Used: <span id="energy">0</span> Units</h2>
+<p id="warning"></p>
+<script src="script.js"></script>
+
+</body>
+</html>
